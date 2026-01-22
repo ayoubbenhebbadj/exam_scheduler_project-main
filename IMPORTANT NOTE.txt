@@ -1,0 +1,7 @@
+IMPORTANT NOTE ON SCHEDULE VISIBILITY
+=====================================
+The exam schedules will NOT be visible to students or professors until they have been approved by:
+1. The Head of Department (Chef de Département)
+2. The Dean (Doyen)
+
+Until both approvals are secured, the schedules remain in a draft/hidden state.
